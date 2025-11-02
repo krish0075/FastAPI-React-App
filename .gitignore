@@ -75,24 +75,24 @@ versions/
 # React Frontend
 # ==========================================
 # dependencies
-frontend/node_modules/
+React/finance-app/node_modules/
 
 # build outputs
-frontend/build/
-frontend/dist/
-frontend/.parcel-cache/
-frontend/.next/
-frontend/out/
+React/finance-app/build/
+React/finance-app/dist/
+React/finance-app/.parcel-cache/
+React/finance-app/.next/
+React/finance-app/out/
 
 # misc
-frontend/.env
-frontend/.env.local
-frontend/.env.development.local
-frontend/.env.test.local
-frontend/.env.production.local
+React/finance-app/.env
+React/finance-app/.env.local
+React/finance-app/.env.development.local
+React/finance-app/.env.test.local
+React/finance-app/.env.production.local
 
 # testing
-frontend/coverage/
+React/finance-app/coverage/
 
 # logs
 npm-debug.log*
